@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>C++ by Shams</title>
+  <style>
+    :root{--accent:#007bff;--bg:#0f1720;--card:#182233;color-scheme: dark}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,#07111a,#07151c);color:#e6eef2;line-height:1.6}
+    .container{max-width:950px;margin:32px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:15px}
+    .avatar{width:65px;height:65px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#70b9ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:#02121a}
+    h1{font-size:22px}
+    .subtitle{color:#9fb3bb;font-size:14px}
+    nav a{color:#cfe8ec;margin-left:14px;text-decoration:none;font-size:14px}
+    main{margin-top:25px;display:grid;gap:20px}
+    .card{background:rgba(255,255,255,0.03);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,10,0.6)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .chip{background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;font-size:13px}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:15px;margin-top:12px}
+    .proj{padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01))}
+    .proj h3{margin-bottom:6px;font-size:16px}
+    .meta{font-size:13px;color:#9fb3bb;margin-bottom:8px}
+    .btn{display:inline-block;margin-top:5px;padding:7px 10px;border-radius:8px;text-decoration:none;border:1px solid rgba(255,255,255,0.08);font-size:13px;color:#cfe8ec}
+    footer{text-align:center;color:#8ea6ad;font-size:13px;padding:10px;margin-top:22px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">C++</div>
+        <div>
+          <h1>C++ by Shams</h1>
+          <div class="subtitle">مشاريعي وشغلي في مجال البرمجة بلغة C++</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">المشاريع</a>
+        <a href="#skills">المهارات</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card" id="about">
+        <h2>عنّي</h2>
+        <p style="margin-top:8px">
+          أنا شمس، مبرمج مهتم بلغة C++ وتطوير البرامج عالية الأداء. بحب أتعلم وأطوّر في مجالات الخوارزميات، الأنظمة، والألعاب.
+        </p>
+      </section>
+
+      <section class="card" id="skills">
+        <h2>المهارات</h2>
+        <div class="skills">
+          <div class="chip">C++</div>
+          <div class="chip">OOP</div>
+          <div class="chip">Data Structures</div>
+          <div class="chip">Algorithms</div>
+          <div class="chip">STL</div>
+          <div class="chip">File Handling</div>
+          <div class="chip">Problem Solving</div>
+        </div>
+      </section>
+
+      <section class="card" id="projects">
+        <h2>مشاريعي</h2>
+        <div class="projects">
+          <div class="proj">
+            <h3>مشروع إدارة الطلاب</h3>
+            <div class="meta">C++ · File Handling · OOP</div>
+            <p>برنامج لإدارة بيانات الطلاب (إضافة، حذف، بحث) باستخدام المفاهيم الكائنية والملفات.</p>
+            <a class="btn" href="#" target="_blank">عرض المزيد</a>
+          </div>
+          <div class="proj">
+            <h3>لعبة XO (Tic Tac Toe)</h3>
+            <div class="meta">C++ · Logic · Arrays</div>
+            <p>لعبة كلاسيكية بسيطة بلغة C++ يمكن لعبها بين شخصين في الكونسول.</p>
+            <a class="btn" href="#" target="_blank">عرض المزيد</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="contact">
+        <h2>تواصل معي</h2>
+        <p style="margin-top:8px">الهاتف: <strong>01275992105</strong></p>
+        <p>البريد الإلكتروني: <a href="mailto:shamsyoussef368@gmail.com">shamsyoussef368@gmail.com</a></p>
+        <p style="margin-top:10px">أقوم بعمل برامج بلغة <strong>C++</strong> وبأسعار مناسبة — تواصل معي للمناقشة والطلب.</p>
+      </section>
+    </main>
+
+    <footer>© 2025 C++ by Shams — تم التصميم بواسطة شمس 💻</footer>
+  </div>
+</body>
+</html>
